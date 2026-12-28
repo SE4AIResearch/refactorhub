@@ -40,42 +40,122 @@
 <p class="venue">Information and Software Technology</p>
 <p class="links"><a href="https://www.sciencedirect.com/science/article/pii/S095058492600399X">Publisher page</a><a href="https://se4airesearch.github.io/clone-refactor-llm/paper-3.html">Replication package</a></p>
 <details><summary>Read abstract</summary><p><strong>Context:</strong> Large Language Models (LLMs) and autonomous coding agents are increasingly involved in software maintenance tasks, including code refactoring. Among these tasks, code clone removal is suited for automation. However, little is known about how AI agents actually perform clone refactoring in real-world development workflows compared to human developers.</p><p><strong>Objectives:</strong> The goal of this paper is to investigate how AI agents perform code clone refactoring through pull requests. We aim to compare the efficiency and review dynamics of clone-related PRs opened by humans and classified as human-authored, opened by humans with explicitly disclosed agent-generated content, or opened by agents with agent-generated content. We also aim to understand the qualitative differences in the way humans and agents describe, justify, and revise their clone refactorings.</p><p><strong>Methods:</strong> This paper presents an empirical study of 300 clone-related pull requests (PRs) from AIDev and supplementary collection from its associated repositories, equally divided into three groups: (1) human-opened PRs classified as human-authored (Pure Human, PH), (2) human-opened PRs with explicitly disclosed agent-generated content (Human-Created/Agent-Generated, HCAG), and (3) agent-opened PRs with agent-generated content (Pure Agent, PA). Classification uses the PR opener and observable content provenance, rather than verified authorship of every commit; reviewer participation is analyzed separately in RQ2.</p><p><strong>Results:</strong> Agent-involved PRs have shorter observed closure intervals and lower recorded review activity, while most modification-scope effects are small or negligible. The qualitative contrast is not uniform across agent-involved groups: explanatory depth occurs in 78 PA, 26 HCAG, and 25 PH PRs. Technical-context errors were recorded in 16 PA, six HCAG, and three PH PRs. These are separate coding distributions; the shared-utility example illustrates the importance of checking affected consumers when consolidating code. Extraction is the most frequent strategy (55–61 cases per group), but the overall strategy association is small and non-significant (V = 0.093, exact-test p = 0.242). Unresolved-clone notes describe several situations rather than a single pattern of intentional deferral.</p><p><strong>Conclusion:</strong> The observed differences concern documentation and review behavior more clearly than broad clone-handling strategies. Review support should connect the proposed consolidation to affected consumers and evidence of preserved behavior. The study does not establish product-specific agent tendencies, success by clone type, or causal productivity gains; its keyword-retrieved sample also limits generalization to undocumented clone changes.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{qian2026ai,
+  title={How do AI agents and humans address code clones? An empirical study on GitHub pull requests},
+  author={Qian, Xing and AlOmar, Eman Abdullah and Fard, Fatemeh Hendijani},
+  journal={Information and Software Technology},
+  pages={108410},
+  year={2026},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2027</div><div>
 <h3>Beyond prompting: An LLM-driven workflow for code clone refactoring</h3>
 <p class="venue">Information and Software Technology</p>
-<p class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0950584926003629">Publisher page</a><a href="https://se4airesearch.github.io/clone-refactor-llm/paper-2.html">Replication package</a></p>
+<p class="links"><a href="Preprint/IST26-preprint.pdf">Preprint (PDF)</a><a href="https://www.sciencedirect.com/science/article/pii/S0950584926003629">Publisher page</a><a href="https://se4airesearch.github.io/clone-refactor-llm/paper-2.html">Replication package</a></p>
 <details><summary>Read abstract</summary><p><strong>Context:</strong> Code clones increase maintenance effort and inconsistency risks. Extract Method can remove duplication, but a correct transformation must compile, preserve behavior, and create a meaningful shared abstraction. One-shot Large Language Model (LLM) generation often fails to satisfy all three requirements.</p><p><strong>Objectives:</strong> We evaluate the end-to-end effectiveness of a structured LLM-driven Extract Method workflow, analyze the impact of clone size, compare it with JDeodorant, and quantify the contribution of its main components through ablation.</p><p><strong>Methods:</strong> The workflow separates clone detection, refactoring generation, structural checking, compilation, and behavioral testing. Multiple agents assess candidate outputs, while retrieval-augmented generation (RAG) supplies examples. A Program Structure Interface (PSI)-based checker verifies that the output performs a meaningful Extract Method transformation.</p><p><strong>Results:</strong> We evaluate the workflow on real-world clone instances collected from the ArgoUML project using Deckard. On the manually confirmed clone pairs, the workflow achieves 93.1% recall, 90.0% usefulness, 80.0% compilation success, and 69.2% test success overall. The results also show that clone size has a noticeable impact on refactoring stability. No single size group dominates every metric: medium clones have the highest usefulness, small clones have the highest compilation rate, and small and medium clones have identical test-success rates, while large clones remain more challenging in later validation stages. To examine cross-project generalization, we repeat the evaluation on 120 clone instances from Apache Tomcat. Across 480 model-level evaluations, 66.3% of the generated refactorings pass all tests, and size-related variation is again observed, although the strongest group depends on the metric and model. For DeepSeek v3.2, removing RAG reduces test success from its 70.0% model-specific baseline to 30.8%; the other ablations produce smaller decreases.</p><p><strong>Conclusion:</strong> Reliable LLM-based clone refactoring benefits from staged validation, structural checking, and iterative feedback.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{qian2026beyond,
+  title={Beyond prompting: An LLM-driven workflow for code clone refactoring},
+  author={Qian, Xing and Ramirez, Amy Arias and AlOmar, Eman Abdullah},
+  journal={Information and Software Technology},
+  pages={108373},
+  year={2026},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2026</div><div>
 <h3>Can large language models identify and refactor code clones? An empirical study</h3>
 <p class="venue">Journal of Systems and Software</p>
-<p class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0164121225003863">Publisher page</a><a href="https://se4airesearch.github.io/clone-refactor-llm/paper-clone-refactor-llm.html">Replication package</a></p>
+<p class="links"><a href="Preprint/JSS25-preprint.pdf">Preprint (PDF)</a><a href="https://www.sciencedirect.com/science/article/pii/S0164121225003863">Publisher page</a><a href="https://se4airesearch.github.io/clone-refactor-llm/paper-clone-refactor-llm.html">Replication package</a></p>
 <details><summary>Read abstract</summary><p>Large Language Models (LLMs), such as GPT-4, have been widely used in various software engineering tasks, including code generation, code clone detection, refactoring and code review. Recent studies have compared the capability of different LLMs on code clone detection, especially the more complex Type-4 clones. However, despite all those studies, little is known about how LLMs perform on clone classification and refactoring compared to the state-of-the-art tools. In this paper, we explore how is GPT-4o’s performance when we consider the results of traditional method JDeodorant as ground truth. We categorized clones into different scenarios, such as whole method clones within the same file, whole method clones in different files, code fragment clones within the same file and code fragment clones in different files. Then, we compared the refactoring capability of LLMs, on different scenarios with JDeodorant based on compilation rate, correctness and the use of lambda expressions. We further expanded our evaluation to include a diverse set of LLMs, including Gemini 2.5 Pro, GPT-3.5, GPT-4o, GPT-5, DeepSeek-R1, Claude Sonnet 3.7, and Claude Opus 4.1, along with traditional tools such as JDeodorant and AntiCopyPaster. These models and tools were applied to 20 cases from the JHotDraw project, covering both Type-1 and Type-2 code clones. Our results show that GPT-4o achieved the perfect performance to identify Type-1 clones, but the accuracy dropped to around 51.2 % for Type-2 clones and around 85.6 % for Type-3 clones. Our findings reveal that while GPT-4o performs well on Type-1 clone classification, it struggles to identify Type-2 and Type-3 clones. For refactoring, GPT-4o achieved good results (84.2 % correctness rate) when refactoring Type-1 clones. However, when clones are Type-2 or Type-3, the correctness of GPT dropped significantly, where it only has 54.6 % for Type-2 and 33.1 % for Type-3, indicating that GPT-4o struggles to refactor complex cases. When it comes to our case study, our results reveal a clear contrast between traditional tools and LLMs. JDeodorant and AntiCopyPaster consistently produced correct refactorings, with all clones detected, compiled, and tests passed. Among LLMs, GPT-4o and GPT-5 stood out, achieving 14 and 15 correct refactorings respectively, while models such as Gemini 2.5 Pro, Claude Sonnet 3.7, and Claude Opus 4.1 showed partial success but often generated incomplete or fragmented changes. DeepSeek-R1 produced mixed results, sometimes replacing clones with calls but also introducing fragmentation of logic. In contrast, GPT-3.5 failed to detect all the clones. We anticipate our work could contribute to a boarder understanding of the capabilities of LLMs on code clone detection and refactoring.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{qian2026can,
+  title={Can large language models identify and refactor code clones? An empirical study},
+  author={Qian, Xing and AlOmar, Eman Abdullah},
+  journal={Journal of Systems and Software},
+  volume={234},
+  pages={112717},
+  year={2026},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2026</div><div>
 <h3>Empirical insights into Chat Generative Pre-trained Transformer-assisted code refactoring and developer dynamics</h3>
 <p class="venue">Engineering Applications of Artificial Intelligence (EAAI)</p>
-<p class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0952197626011474">Publisher page</a><a href="https://sites.google.com/stevens.edu/refactoringprogramspinnacle24/">Dataset</a></p>
+<p class="links"><a href="Preprint/EAAI26-preprint.pdf">Preprint (PDF)</a><a href="https://www.sciencedirect.com/science/article/pii/S0952197626011474">Publisher page</a><a href="https://sites.google.com/stevens.edu/refactoringprogramspinnacle24/">Dataset</a></p>
 <details><summary>Read abstract</summary><p>Large Language Models (LLMs) have become an increasingly popular tool in all aspects of code development. By now, the capabilities of LLMs in code production have been substantially researched. Despite recent studies investigating the capabilities of LLMs in code production, little is known about the practical use of LLMs by developers in a refactoring context. In an effort to close this gap, we conducted an empirical study based on interactions between developers and Chat Generative Pre-trained Transformer (ChatGPT). Using Developer-Generative Pre-trained Transformer (DevGPT) dataset, our study aimed to further preliminary research on how developers can use ChatGPT to refactor code effectively. To do so, we focus on the extent to which ChatGPT was helpful, the prompt that gives a successful answer in the fewest interactions, and the programming languages in which ChatGPT is most effective. We found that, overall, ChatGPT provided developers with code that they could directly utilize in their projects more often than code that needed modifications. Our prompt taxonomy suggested that developers can often avoid lengthier conversations by using more direct prompts that define ChatGPT's role or providing code snippets, rather than the approach of requesting code diagnosis, explanations, or code generation. Finally, ChatGPT demonstrates varying proficiency levels in different programming languages, with Cascading Style Sheets (CSS) receiving the most effective support. These insights provide valuable guidance for developers looking to optimize their use of ChatGPT for code refactoring.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{grant2026empirical,
+  title={Empirical insights into Chat Generative Pre-trained Transformer-assisted code refactoring and developer dynamics},
+  author={Grant, James and Mo, Jocelyn and Jiang, Bowen and AlOmar, Eman Abdullah},
+  journal={Engineering Applications of Artificial Intelligence},
+  volume={177},
+  pages={114865},
+  year={2026},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
+</div></article><article class="paper"><div class="year">2026</div><div>
+<h3>A systematic mapping study on the research landscape of LLM-based code clone detection</h3>
+<p class="venue">Information and Software Technology</p>
+<p class="links"><a href="Preprint/IST26-mapping-preprint.pdf">Preprint (PDF)</a><a href="https://www.sciencedirect.com/science/article/pii/S0950584926000856">Publisher page</a></p>
+<details><summary>Read abstract</summary><p><strong>Context:</strong> Code clone refactoring is the practice of identifying and manipulating code duplicates to enhance code quality. Code duplication can pose some difficulties in programming, making code clone refactoring a prominent topic of research. Initial models of code clone detection were introduced using textual analysis in NiCad. Soon after using token-based models, we are now using models with large language models (LLMs). LLMs are AI models trained on large-scale datasets, enabling them to understand programming problems at a high level. LLMs such as GPT, Llama, Starcoder, and Falcon have led new code clone detection ambitions. Because of the complexity and difficulty of many coding problems, LLMs are able to comprehend them and create results at an extremely high level. This has led to the usage of LLMs such as Claude, ChatGPT, and Gemini.</p><p><strong>Objective:</strong> The aim of our research is to provide a comprehensive analysis of existing literature on LLM-based code clone detection practices. Our research will provide a comparison between primary research studies, giving us an overall evaluation of the landscape of clone detection, with the rise of LLM models.</p><p><strong>Methods:</strong> Our research focused on 28 primary studies published within the past two years. These studies were selected through a combination of keyword-based database searches targeting terms related to LLMs, code clone detection, and refactoring. Human validation was used to confirm that each study directly addressed the core themes of LLM-driven software engineering practices.</p><p><strong>Results:</strong> Our analysis of 28 studies shows that LLMs can improve code clone detection, particularly for more complex clones such as Type-3 and Type-4. ChatGPT-4 outperformed earlier versions across multiple benchmarks. Few-shot and context-specific prompting were the most common and effective techniques, appearing in 65% of the studies and contributing to higher precision and recall. However, prompt sensitivity remains a major issue because subtle wording changes can lead to substantial variation in LLM responses. Most studies were limited in the programming languages tested, as Java was used in 83% of the studies and Python in 50%. Type-4 clone detection remains a challenge, with LLMs having difficulty.</p><p><strong>Conclusion:</strong> Future research on code clone detection and refactoring requires specific research directions. Specifically, multilingual testing, prompt sensitivity, and generalization. As research progresses, examining these methods will enable the effective, repeated use of LLM models in coding problems. Existing studies focus on detection rather than downstream refactoring applications, highlighting a gap in actionable tooling. Addressing these challenges will be essential for deploying LLMs in reliable, repeatable software engineering workflows.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{jiang2026systematic,
+  title={A systematic mapping study on the research landscape of LLM-based code clone detection},
+  author={Jiang, Bowen and Ruffolo, Mitchell and Kulkarni, Aaditya and Canini, Teia and AlOmar, Eman Abdullah},
+  journal={Information and Software Technology},
+  pages={108096},
+  year={2026},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2025</div><div>
 <h3>ChatGPT for code refactoring: Analyzing topics, interaction, and effective prompts</h3>
 <p class="venue">International Conference on Collaborative Advances in Software and Computing (CASCON)</p>
 <p class="links"><a href="Preprint/CASCON25-preprint.pdf">Preprint (PDF)</a><a href="https://ieeexplore.ieee.org/abstract/document/11344579">Publisher page</a><a href="https://smilevo.github.io/self-affirmed-refactoring/GPT-refactoring/index.html">Dataset</a></p>
 <details><summary>Read abstract</summary><p>Large Language Models (LLMs), such as ChatGPT, have become widely popular and widely used in various software engineering tasks such as refactoring, testing, code review, and program comprehension. Although recent studies have examined the effectiveness of LLMs in recommending and suggesting refactoring, there is a limited understanding of how developers express their refactoring needs when interacting with ChatGPT. In this paper, our goal is to explore interactions related to refactoring between developers and ChatGPT to better understand how developers identify areas for improvement in code, and how ChatGPT addresses developers' needs. Our approach involves text mining 715 refactoring-related interactions from 29,778 ChatGPT prompts and responses, as well as the analysis of developers' explicit refactoring intentions.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@inproceedings{alomar2025chatgpt,
+  title={Chatgpt for code refactoring: Analyzing topics, interaction, and effective prompts},
+  author={AlOmar, Eman Abdullah and Xu, Luo and Martinez, Sofia and Peruma, Anthony and Mkaouer, Mohamed Wiem and Newman, Christian D and Ouni, Ali},
+  booktitle={2025 IEEE International Conference on Collaborative Advances in Software and COmputiNg (CASCON)},
+  pages={389--398},
+  year={2025},
+  organization={IEEE}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2025</div><div>
 <h3>Software refactoring research with large language models: A systematic literature review</h3>
 <p class="venue">Journal of Systems and Software (JSS)</p>
 
-<p class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0164121225004315">Publisher page</a></p>
+<p class="links"><a href="https://arxiv.org/pdf/2611.14027">Preprint (PDF)</a><a href="https://www.sciencedirect.com/science/article/pii/S0164121225004315">Publisher page</a></p>
 <details><summary>Read abstract</summary><p>Code refactoring is the improvement of code internally without changing the external functionalities of the program. Due to its exhaustive nature, developers often avoid manually refactoring code. Researchers have since looked into utilizing Large Language Models (LLMs) to automate the task of refactoring. Aim and Method: Despite the promising results, there is a lack of clear understanding of LLMs’ effectiveness in automated refactoring. In order to address this issue, we conducted a Systematic Literature Review (SLR) of 50 primary studies. We categorized the studies into different refactoring methods studied, prompt engineering and techniques conducted, LLM tools used, languages used, and datasets used. We touched upon the benchmarks each study had used, how accurate LLM-generated refactorings are, and the challenges that this field faces currently.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{martinez2026software,
+  title={Software refactoring research with large language models: A systematic literature review},
+  author={Martinez, Sofia and Xu, Luo and Elnaggar, Mariam and Alomar, Eman Abdullah},
+  journal={Journal of Systems and Software},
+  volume={235},
+  pages={112762},
+  year={2026},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2024</div><div>
 <h3>How to refactor this code? An exploratory study on developer-ChatGPT refactoring conversations</h3>
 <p class="venue">International Conference on Mining Software Repositories (MSR)</p>
 <p class="links"><a href="Preprint/MSR24-preprint.pdf">Preprint (PDF)</a><a href="https://dl.acm.org/doi/abs/10.1145/3643991.3645081">Publisher page</a><a href="https://smilevo.github.io/self-affirmed-refactoring/MSR24_index.html">Dataset</a></p>
 <details><summary>Read abstract</summary><p>Large Language Models (LLMs), like ChatGPT, have gained widespread popularity and usage in various software engineering tasks, including refactoring, testing, code review, and program comprehension. Despite recent studies delving into refactoring documentation in commit messages, issues, and code review, little is known about how developers articulate their refactoring needs when interacting with ChatGPT. In this paper, our goal is to explore conversations between developers and ChatGPT related to refactoring to better understand how developers identify areas for improvement in code and how ChatGPT addresses developers' needs. Our approach relies on text mining refactoring-related conversations from 17,913 ChatGPT prompts and responses, and investigating developers' explicit refactoring intention. Our results reveal that (1) developer-ChatGPT conversations commonly involve generic and specific terms/phrases; (2) developers often make generic refactoring requests, while ChatGPT typically includes the refactoring intention; and (3) various learning settings when prompting ChatGPT in the context of refactoring. We envision that our findings contribute to a broader understanding of the collaboration between developers and AI models.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@inproceedings{alomar2024refactor,
+  title={How to refactor this code? An exploratory study on developer-ChatGPT refactoring conversations},
+  author={AlOmar, Eman Abdullah and Venkatakrishnan, Anushkrishna and Mkaouer, Mohamed Wiem and Newman, Christian and Ouni, Ali},
+  booktitle={Proceedings of the 21st International Conference on Mining Software Repositories},
+  pages={202--206},
+  year={2024}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article><article class="paper"><div class="year">2023</div><div>
 <h3>Exploring ChatGPT’s code refactoring capabilities: An empirical study</h3>
 <p class="venue">Expert Systems with Applications (ESWA)</p>
 <p class="links"><a href="Preprint/ESWA23-preprint.pdf">Preprint (PDF)</a><a href="https://www.sciencedirect.com/science/article/pii/S0957417424004676">Publisher page</a><a href="https://sites.google.com/stevens.edu/chatgptdataanalysis/home">Dataset</a></p>
 <details><summary>Read abstract</summary><p>ChatGPT has shown great potential in the field of software engineering with its ability to generate code. Yet, ChatGPT’s ability to interpret code has been deemed unreliable and faulty, which causes concern for the platform’s ability to properly refactor code. To confront this concern, we carried out a study to assess ChatGPT’s abilities and limitations in refactoring code. We divided the study into three parts: if ChatGPT can refactor the code, if the refactored code preserves the behavior of the original code segments, and if ChatGPT is capable of providing documentation for the refactored code to provide insights into intent, instructions, and impact. We focused our research specifically on eight quality attributes to use when prompting ChatGPT to refactor our dataset of 40 Java code segments. After collecting the refactored code segments from ChatGPT, as well as data on whether the behavior was preserved, we ran the refactored code through PMD, a source code analyzer, to find programming flaws. We also tested ChatGPT’s accuracy in generating documentation for the refactored code and analyzed the difference between the results of each quality attribute.</p></details>
+<details class="cite"><summary>Cite</summary><pre><code>@article{depalma2024exploring,
+  title={Exploring ChatGPT’s code refactoring capabilities: An empirical study},
+  author={DePalma, Kayla and Miminoshvili, Izabel and Henselder, Chiara and Moss, Kate and AlOmar, Eman Abdullah},
+  journal={Expert Systems with Applications},
+  volume={249},
+  pages={123602},
+  year={2024},
+  publisher={Elsevier}
+}</code></pre><button type="button" class="copy">Copy BibTeX</button><span role="status"></span></details>
 </div></article>
 </section>
 <section id="teaching"><h2>Refactoring in the classroom</h2>
@@ -88,6 +168,14 @@
 <script>
 document.querySelectorAll('.switch button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.switch button').forEach(o=>{o.setAttribute('aria-pressed',o===b);document.getElementById(o.dataset.v).hidden=o!==b});
+}));
+</script>
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const code=b.parentElement.querySelector('code'), status=b.nextElementSibling;
+  try{await navigator.clipboard.writeText(code.textContent);status.textContent='Copied';}
+  catch(e){getSelection().selectAllChildren(code);status.textContent='Selected. Press Ctrl+C or Cmd+C to copy.';}
+  setTimeout(()=>status.textContent='',4000);
 }));
 </script>
 </body>

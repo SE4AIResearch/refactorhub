@@ -55,3 +55,6 @@ details p{margin-top:.75rem}
 footer{border-top:1px solid var(--rule);color:var(--muted);padding-block:2rem;font-size:.95rem}
 @media(max-width:52rem){.hero{grid-template-columns:minmax(0,1fr);padding-block:2.5rem;gap:2rem}pre{font-size:.75rem;min-height:20.6rem}.paper{grid-template-columns:minmax(0,1fr);gap:.5rem}}
 @media(max-width:26rem){pre{font-size:.68rem;min-height:19rem}pre span{padding:0 .75rem}pre .add::before{left:-.55rem}}
+.cite pre{min-height:0;margin:.5rem 0 .75rem;padding:1rem;background:#fff;border:1px solid var(--rule);border-radius:8px;font-size:.8rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.copy{font:600 .95rem Plex,system-ui,sans-serif;color:var(--blue);background:#fff;border:1px solid var(--rule);border-radius:6px;padding:.4rem .9rem;cursor:pointer}
+.cite [role=status]{margin-left:.75rem;font-size:.9rem;color:var(--muted)}
